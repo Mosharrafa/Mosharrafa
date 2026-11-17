@@ -26,8 +26,8 @@ Through projects ranging from vulnerability management to threat detection, I fo
 - **[Incident Response: Incident Report: Potential Impossible Travel Detection](https://github.com/Mosharrafa/Incident-Report-Potential-Impossible-Travel-Detection)**
 
 <h2>📜 Certifications:</h2>
-- Microsoft SC-200: Expected May 2026 <br>
-- CompTIA Security+: Expected March 2026 <br>
+- Microsoft SC-200: Expected Dec 2026 <br>
+- CompTIA Security+: Issued Aug 2026 · Expires Aug 2029 <br>
 - CompTIA Network+ : Issued Sep 2025 · Expires Sep 2028
 
 ## 🤳 Connect with Me:
