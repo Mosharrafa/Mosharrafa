@@ -32,6 +32,7 @@ I simulate real attacks, investigate them end to end, and document how they happ
 | Project | What it covers |
 |---|---|
 | **[Hybrid Identity Lab: Active Directory + Microsoft Entra ID](https://github.com/Mosharrafa/Hybrid-Identity-Lab-AD-Entra)** | AD forest on Azure synced to Entra ID with Password Hash Sync and OU-scoped filtering, Conditional Access (MFA, block legacy auth), hybrid SSPR with password writeback, AD Recycle Bin, audit logging for SIEM |
+| **[Entra PIM, Just-in-Time Admin Access](https://github.com/Mosharrafa/Entra-PIM-JIT-Access-Lab)** | Eligible User Administrator assignment with MFA, justification and approval, tested with before/after access checks and PIM audit evidence |
 
 **Next in this lab:** Entra ID Protection, Privileged Identity Management, Microsoft Sentinel integration.
 
