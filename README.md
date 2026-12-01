@@ -2,30 +2,60 @@
 
 # Mosharrafa Ahmad
 
-### SOC Analyst · Cloud Security · Identity & Access Management
+### Cybersecurity Analyst · Cloud Security · Identity & Access Management
 
 I simulate real attacks, investigate them end to end, and document how they happened, how I found them, and how to prevent them.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moshahm)
 ![Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=for-the-badge)
 ![Network+](https://img.shields.io/badge/CompTIA-Network%2B-C8202F?style=for-the-badge)
-![SC-200](https://img.shields.io/badge/Microsoft-SC--200%20(Dec%202026)-0078D4?style=for-the-badge)
+![SC-300](https://img.shields.io/badge/Microsoft-SC--300_In_Progress-0078D4?style=for-the-badge)
 
-[**🔐 Identity & Access**](#-identity--access-management) · [**🚨 Security Operations**](#-security-operations) · [**⚠️ Vulnerability Management**](#️-vulnerability-management) · [**📜 Certifications**](#-certifications)
+[**🔐 Identity & Access**](#-identity--access-management) ·
+[**🛡️ Vulnerability Management**](#-vulnerability-management--security-hardening) ·
+[**🚨 Security Operations**](#-security-operations) ·
+[**🛠️ Technical Skills**](#-technical-skills) ·
+[**📜 Certifications**](#-certifications)
 
 </div>
 
 ---
 
+## 👨‍💻 About Me
+
+- 5 years of professional IT Service Desk and technical support experience in MSP environments.
+- Strong foundation in technical troubleshooting, IT service management, incident handling, and escalation.
+- Hands-on portfolio focused on Microsoft identity technologies, privileged access, vulnerability remediation, and security operations.
+- Interested in identity lifecycle management, authentication security, least privilege, and security automation.
+- Committed to continuous learning, practical implementation, and evidence-based technical documentation.
+
+---
+
+
 ## 🧭 What I Do
 
 | Area | Focus |
 |---|---|
-| 🚨 **Security Operations** | Threat hunting, incident response, detection rules (Microsoft Defender, Azure) |
-| ⚠️ **Vulnerability Management** | Assessment, DISA STIG hardening, remediation |
-| 🔐 **Identity & Access Management** | Hybrid identity with Active Directory and Microsoft Entra ID |
+| 🔐 **Identity & Access Management (IAM)** | Active Directory, Microsoft Entra ID, Hybrid Identity, Entra Connect Sync, PHS, SSPR, Password Writeback |
+| 🔑 **Privileged Access Management (PAM)** | Entra PIM, JIT Access, RBAC, Approval Workflows, Least Privilege, Privileged Access Auditing |
+| 🛡️ **Authentication & Identity Security** | Phishing-Resistant MFA, FIDO2, Passkeys, WebAuthn, Conditional Access, Authentication Strengths, Temporary Access Pass |
+| 🔗 **Identity Federation & Lifecycle Management** | SAML 2.0, SSO, SCIM 2.0, Enterprise Applications, AWS IAM Identity Center, Cross-Cloud Federation, Automated Provisioning and Deprovisioning |
+| ⚠️ **Vulnerability Management** | Tenable, Vulnerability Assessment, Risk-Based Remediation, Patch Management, Remediation Validation |
+| ⚙️ **Security Hardening & Compliance** | DISA STIG, Windows 11 Security Hardening, PowerShell, Security Auditing, Compliance Validation |
+| 🚨 **Security Operations (SOC)** | Threat Hunting, Incident Response, Detection Engineering, Microsoft Defender, Microsoft Sentinel, KQL |
+| 💻 **IT Operations & Infrastructure** | 5 Years of MSP Experience, IT Service Desk, Technical Troubleshooting, ITSM, Incident Management, Technical Documentation |
+
 
 ---
+
+### 📚 Currently Working On
+
+- Phishing-Resistant MFA — FIDO2, Passkeys, WebAuthn, Temporary Access Pass (TAP), Authentication Strengths
+- Enterprise SSO & Identity Federation — SAML 2.0, Microsoft Entra ID, AWS IAM Identity Center
+- Automated Identity Provisioning — SCIM 2.0, User Provisioning and Deprovisioning
+
+
+
 
 ## 🔐 Identity & Access Management
 
@@ -34,7 +64,7 @@ I simulate real attacks, investigate them end to end, and document how they happ
 | **[Hybrid Identity Lab: Active Directory + Microsoft Entra ID](https://github.com/Mosharrafa/Hybrid-Identity-Lab-AD-Entra)** | AD forest on Azure synced to Entra ID with Password Hash Sync and OU-scoped filtering, Conditional Access (MFA, block legacy auth), hybrid SSPR with password writeback, AD Recycle Bin, audit logging for SIEM |
 | **[Entra PIM, Just-in-Time Admin Access](https://github.com/Mosharrafa/Entra-PIM-JIT-Access-Lab)** | Eligible User Administrator assignment with MFA, justification and approval, tested with before/after access checks and PIM audit evidence |
 
-**Next in this lab:** Entra ID Protection, Privileged Identity Management, Microsoft Sentinel integration.
+**Next in this lab:** FIDO2 Passkeys, Phishing-Resistant MFA, SAML SSO, SCIM Provisioning, AWS IAM Identity Center, Entra ID Protection, Identity Governance, and Microsoft Sentinel integration.
 
 ---
 
@@ -81,7 +111,8 @@ I simulate real attacks, investigate them end to end, and document how they happ
 |---|---|
 | CompTIA Security+ | Issued Aug 2026 · Expires Aug 2029 |
 | CompTIA Network+ | Issued Sep 2025 · Expires Sep 2028 |
-| Microsoft SC-200: Security Operations Analyst | Exam planned Dec 2026 |
+| Microsoft SC-300: Identity and Access Administrator | Exam planned Dec 2026 |
+
 
 ## 🛠️ Tools & Technologies
 
