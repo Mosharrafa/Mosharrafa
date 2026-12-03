@@ -64,8 +64,9 @@ I simulate real attacks, investigate them end to end, and document how they happ
 | **[Hybrid Identity Lab: Active Directory + Microsoft Entra ID](https://github.com/Mosharrafa/Hybrid-Identity-Lab-AD-Entra)** | AD forest on Azure synced to Entra ID with Password Hash Sync and OU-scoped filtering, Conditional Access (MFA, block legacy auth), hybrid SSPR with password writeback, AD Recycle Bin, audit logging for SIEM |
 | **[Entra PIM, Just-in-Time Admin Access](https://github.com/Mosharrafa/Entra-PIM-JIT-Access-Lab)** | Eligible User Administrator assignment with MFA, justification and approval, tested with before/after access checks and PIM audit evidence |
  **[Entra SAML SSO](https://github.com/Mosharrafa/Entra-SAML-SSO-Lab)** | SAML 2.0 SSO between Entra ID (IdP) and Microsoft's SAML Toolkit (SP). Tested direct assignment, group assignment and unassigned-user denial (AADSTS50105), with sign-in log evidence |
+ | **[Entra ID Protection, Risk-Based Conditional Access](https://github.com/Mosharrafa/Entra-ID-Protection-Lab)** | User-risk and sign-in-risk policies in Report-only, an Anonymous IP detection from a Tor test sign-in, session revocation, production rollout runbook and policy-as-code JSON |
 
-**Next labs:** FIDO2 Passkeys, Phishing-Resistant MFA, SCIM Provisioning, AWS IAM Identity Center, Entra ID Protection, Identity Governance, and Microsoft Sentinel integration.
+**Next labs:** FIDO2 Passkeys, Phishing-Resistant MFA, SCIM Provisioning, AWS IAM Identity Center,Identity Governance, and Microsoft Sentinel integration.
 
 ---
 
