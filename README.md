@@ -66,9 +66,9 @@ I simulate real attacks, investigate them end to end, and document how they happ
  **[Entra SAML SSO](https://github.com/Mosharrafa/Entra-SAML-SSO-Lab)** | SAML 2.0 SSO between Entra ID (IdP) and Microsoft's SAML Toolkit (SP). Tested direct assignment, group assignment and unassigned-user denial (AADSTS50105), with sign-in log evidence |
  | **[Entra ID Protection, Risk-Based Conditional Access](https://github.com/Mosharrafa/Entra-ID-Protection-Lab)** | User-risk and sign-in-risk policies in Report-only, an Anonymous IP detection from a Tor test sign-in, session revocation, production rollout runbook and policy-as-code JSON |
  | **[Entra ID Protection Validation (Lab 4.1)](https://github.com/Mosharrafa/Entra-ID-Protection-Validation)** | Follow-up to Lab 4: verified a named Report-only policy match, session revocation against an already-open browser session, and cloud password writeback to on-prem AD, with PowerShell checks and redacted evidence |
+ | **[AD Joiner Automation with n8n](https://github.com/Mosharrafa/AD-n8n-Joiner)** | PowerShell watcher detects a new AD test account and sends an authenticated event to n8n, which generates a welcome message and writes a timestamped audit row. Joiner part only, with redacted evidence and a 60-second walkthrough |
 
-**Next labs:** FIDO2 Passkeys, Phishing-Resistant MFA, SCIM Provisioning, AWS IAM Identity Center, Identity Governance, and Microsoft Sentinel integration.
-
+**Next labs:** Slack notifications and group assignment for the joiner flow, Mover and Leaver automation, FIDO2 Passkeys, Phishing-Resistant MFA, SCIM Provisioning, AWS IAM Identity Center, Identity Governance, and Microsoft Sentinel integration.
 
 ---
 
